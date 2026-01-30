@@ -1,0 +1,43 @@
+@page "/playground"
+
+<h1>Playground</h1>
+<p>
+    Sempre que um novo componente for criado, adiciona aqui uma secção para o testar.
+</p>
+
+<hr />
+<h2>Accordion</h2>
+
+<section class="playground-section">
+    <h3>With container</h3>
+    <div class="playground-stack">
+        <Accordion Title="Title main">
+            Consectetur adipiscing elit aenean commodo ligula eget dolor aenean.
+        </Accordion>
+
+        <Accordion Title="Title main" IsOpen="true">
+            Consectetur adipiscing elit aenean commodo ligula eget dolor aenean.
+        </Accordion>
+
+        <Accordion Title="Title main" Disabled="true">
+            Consectetur adipiscing elit aenean commodo ligula eget dolor aenean.
+        </Accordion>
+    </div>
+</section>
+
+<section class="playground-section">
+    <h3>Without container</h3>
+    <div class="playground-stack">
+        <Accordion Title="Title main" HasContainer="false">
+            Consectetur adipiscing elit aenean commodo ligula eget dolor aenean.
+        </Accordion>
+
+        <Accordion Title="Title main" HasContainer="false" IsOpen="true">
+            Consectetur adipiscing elit aenean commodo ligula eget dolor aenean.
+        </Accordion>
+
+        <Accordion Title="Title main" HasContainer="false" Disabled="true">
+            Consectetur adipiscing elit aenean commodo ligula eget dolor aenean.
+        </Accordion>
+    </div>
+</section>
