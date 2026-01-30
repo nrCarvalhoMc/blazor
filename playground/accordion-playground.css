@@ -1,0 +1,97 @@
+@import url("../Accordion.razor.css");
+
+:root {
+  --neutral-0: #ffffff;
+  --neutral-5: #f5f5f5;
+  --neutral-20: #d5d5d5;
+  --neutral-50: #7c7d7d;
+  --neutral-60: #6f7070;
+  --neutral-80: #4e4f4f;
+  --neutral-90: #373838;
+  --neutral-100: #000000;
+  --neutral-background-light: #f5f5f5;
+  --primary-500: #eb0203;
+  --others-focus-variant: #3841ee;
+  --outline-size-default: 1px;
+  --outline-size-selected: 2px;
+  --outline-size-focus: 2px;
+  --outline-default: var(--neutral-60);
+  --outline-default-variant: var(--neutral-20);
+  --outline-hover: var(--neutral-80);
+  --outline-primary-default: var(--primary-500);
+  --outline-disabled: var(--neutral-50);
+  --surface-default: var(--neutral-0);
+  --surface-default-variant: var(--neutral-0);
+  --surface-hover: var(--neutral-5);
+  --surface-disabled: var(--neutral-5);
+  --surface-disabled-variant: var(--neutral-20);
+  --on-surface-default: var(--neutral-100);
+  --on-surface-variant: var(--neutral-80);
+  --on-surface-disabled: var(--neutral-90);
+  --spacing-2xs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --border-radius-default: 8px;
+  --font-family: "Open Sans", Arial, sans-serif;
+  --font-weight-semibold: 600;
+  --font-size-body: 16px;
+  --font-line-height-body: 24px;
+  --elevation-flat-x: 0px;
+  --elevation-flat-y: 0px;
+  --elevation-flat-blur: 2px;
+  --elevation-flat-spread-radius: 0px;
+  --elevation-flat-color: rgba(0, 0, 0, 0.15);
+}
+
+body {
+  margin: 0;
+  background: var(--neutral-background-light);
+  color: var(--on-surface-default);
+  font-family: var(--font-family);
+}
+
+.playground {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  display: grid;
+  gap: var(--spacing-lg);
+}
+
+.playground__header {
+  display: grid;
+  gap: var(--spacing-xs);
+}
+
+.playground__title {
+  margin: 0;
+  font-size: 28px;
+  line-height: 36px;
+}
+
+.playground__subtitle {
+  margin: 0;
+  color: var(--on-surface-variant);
+}
+
+.playground__section {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.playground__section-title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.playground__stack {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.accordion__header {
+  font-weight: var(--font-weight-semibold);
+}
